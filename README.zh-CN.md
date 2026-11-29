@@ -28,7 +28,7 @@
 
 ```bash
 git clone https://github.com/dangzitou/xmu-rollcall-bot-new.git
-cd xmu-rollcall-bot
+cd xmu-rollcall-bot-new
 python -m pip install -e ./xmu-rollcall-cli
 ```
 
